@@ -24,7 +24,8 @@
   },
   "files": [
     "lib",
-    "ExposeRuntimeCssAssetsPlugin.js"
+    "ExposeRuntimeCssAssetsPlugin.js",
+    "ExposeRuntimeCssAssetsPlugin.d.ts"
   ],
   "repository": {
     "type": "git",
